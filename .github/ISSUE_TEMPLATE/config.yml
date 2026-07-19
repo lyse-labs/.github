@@ -1,0 +1,17 @@
+blank_issues_enabled: false
+contact_links:
+  - name: lyse — issues & discussions
+    url: https://github.com/lyse-labs/lyse/issues/new/choose
+    about: Bug reports and feature requests for the CLI / library.
+  - name: lyse — discussions
+    url: https://github.com/lyse-labs/lyse/discussions
+    about: Ask questions, share patterns, propose ideas before they become formal issues.
+  - name: lyse-bench — issues
+    url: https://github.com/lyse-labs/lyse-bench/issues/new
+    about: Corrections or additions to the benchmark corpus.
+  - name: lyse-registry — issues
+    url: https://github.com/lyse-labs/lyse-registry/issues/new
+    about: Bug reports and requests for the component registry.
+  - name: Security vulnerabilities
+    url: https://github.com/lyse-labs/lyse/security/advisories/new
+    about: Report security issues privately via GitHub Security Advisories. Do not open a public issue.
